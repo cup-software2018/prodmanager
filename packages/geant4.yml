@@ -1,6 +1,6 @@
 # Geant4. The mesa packages are those installed on cupdev1 (2026-11-19).
 group: "geant4"
-description: "Geant4 runtime dependencies (XML, Qt5, OpenGL)"
+description: "Geant4 runtime dependencies (XML, Qt5, Qt6, OpenGL)"
 products: ["GEANT4"]
 repos: []
 packages:
@@ -9,8 +9,12 @@ packages:
   # GDML (G4persistency) reads XML with Xerces-C
   - "xerces-c"
   - "xerces-c-devel"
+  # Qt5 for V11.1.3, Qt6 for V11.4.3 (11.4 picks Qt6 when it is installed)
   - "qt5-qtbase"
   - "qt5-qtbase-devel"
+  - "qt6-qtbase"
+  - "qt6-qtbase-gui"
+  - "qt6-qtbase-devel"
   - "mesa-dri-drivers"
   - "mesa-libEGL"
   - "mesa-libEGL-devel"
